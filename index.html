@@ -1,0 +1,669 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>How to Contact Zelle | Payment Information Guide</title>
+
+<meta name="description" content="Learn how to find official assistance for Zelle payments, enrollment, transactions and account questions. Independent informational website.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f6fb;
+  color: #27213b;
+  line-height: 1.6;
+}
+
+header {
+  background: #21183c;
+  color: white;
+  padding: 20px 7%;
+}
+
+.nav {
+  max-width: 1150px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.hero {
+  background: linear-gradient(135deg,#21183c,#493477);
+  color: white;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.tag {
+  display: inline-block;
+  background: #ffffff20;
+  padding: 7px 15px;
+  border-radius: 25px;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-size: clamp(34px,5vw,54px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: #e2dced;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  color: #35245f;
+  padding: 14px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 65px 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: #777183;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 27px;
+  border-radius: 14px;
+  border: 1px solid #eeeaf5;
+  box-shadow: 0 5px 20px #21183c08;
+  transition: .2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px #21183c12;
+}
+
+.card-icon {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #777183;
+  font-size: 14px;
+}
+
+.steps {
+  background: white;
+  border-radius: 16px;
+  padding: 35px;
+  margin-top: 35px;
+}
+
+.steps h2 {
+  margin-bottom: 18px;
+}
+
+.steps ol {
+  padding-left: 22px;
+}
+
+.steps li {
+  margin: 13px 0;
+}
+
+.steps a {
+  color: #52368c;
+}
+
+.contact-section {
+  background: #eeeafa;
+  padding: 65px 20px;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.contact-section p {
+  color: #777183;
+}
+
+.phone-box {
+  background: white;
+  max-width: 520px;
+  margin: 25px auto 0;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px #21183c0a;
+}
+
+.phone-number {
+  display: inline-block;
+  color: #52368c;
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 10px 0;
+}
+
+.phone-number:hover {
+  text-decoration: underline;
+}
+
+.disclaimer {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 25px;
+  background: white;
+  border-left: 4px solid #63499a;
+  border-radius: 8px;
+}
+
+.disclaimer h3 {
+  margin-bottom: 10px;
+}
+
+.disclaimer p {
+  color: #777183;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+footer {
+  background: #21183c;
+  color: #ddd6eb;
+  text-align: center;
+  padding: 30px 15px;
+  font-size: 13px;
+}
+
+/* CONTACT POPUP */
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15,10,29,.68);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 9999;
+}
+
+.popup-overlay.show {
+  display: flex;
+}
+
+.popup {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 35px 25px;
+  border-radius: 18px;
+  text-align: center;
+  position: relative;
+  animation: popupIn .3s ease;
+  box-shadow: 0 20px 70px #0004;
+}
+
+@keyframes popupIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.close {
+  position: absolute;
+  top: 12px;
+  right: 17px;
+  border: 0;
+  background: transparent;
+  font-size: 27px;
+  cursor: pointer;
+  color: #777;
+}
+
+.popup-icon {
+  width: 65px;
+  height: 65px;
+  background: #eeeafa;
+  color: #52368c;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  margin: 0 auto 18px;
+}
+
+.popup h2 {
+  margin-bottom: 10px;
+}
+
+.popup p {
+  color: #777183;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.popup-number {
+  display: block;
+  color: #52368c;
+  font-size: 27px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-bottom: 18px;
+}
+
+.popup-number:hover {
+  text-decoration: underline;
+}
+
+.popup-note {
+  font-size: 11px !important;
+  color: #777183;
+  line-height: 1.5;
+}
+
+@media(max-width:600px) {
+  .hero {
+    padding: 65px 20px;
+  }
+
+  .container {
+    padding: 45px 18px;
+  }
+
+  .phone-number,
+  .popup-number {
+    font-size: 23px;
+  }
+
+  .nav {
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: 19px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+  <div class="nav">
+    <div class="logo">PaymentGuide</div>
+    <a href="#contact">Contact Us</a>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+  <div class="hero-content">
+
+    <span class="tag">
+      Independent Information Resource
+    </span>
+
+    <h1>How to Contact Zelle®</h1>
+
+    <p>
+      Looking for information about Zelle payments,
+      enrollment or transaction questions?
+      Find the appropriate official support resources.
+    </p>
+
+    <a class="btn"
+       href="https://www.zelle.com/contact"
+       target="_blank"
+       rel="noopener noreferrer">
+       Visit Official Zelle Website
+    </a>
+
+  </div>
+</section>
+
+<main>
+
+<!-- INFORMATION CARDS -->
+
+<section class="container">
+
+  <div class="section-title">
+    <h2>How Can We Help You?</h2>
+    <p>
+      Explore common payment information topics.
+    </p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="card-icon">💳</div>
+      <h3>Payment Questions</h3>
+      <p>
+        Learn how to check payment status
+        through your participating bank.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">👤</div>
+      <h3>Enrollment Information</h3>
+      <p>
+        Understand where to find help with
+        enrollment through your bank.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🔒</div>
+      <h3>Security Information</h3>
+      <p>
+        Learn about suspicious transactions
+        and protecting your payment information.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🏦</div>
+      <h3>Bank Assistance</h3>
+      <p>
+        Find the appropriate bank or credit
+        union support resources.
+      </p>
+    </div>
+
+  </div>
+
+  <!-- INSTRUCTIONS -->
+
+  <div class="steps">
+
+    <h2>How to Find Zelle Payment Assistance</h2>
+
+    <ol>
+      <li>
+        Open your participating bank's official website.
+      </li>
+
+      <li>
+        Log in through your bank's secure application.
+      </li>
+
+      <li>
+        Find the Zelle payment section.
+      </li>
+
+      <li>
+        Locate the bank's customer service information.
+      </li>
+
+      <li>
+        Contact your financial institution for
+        account-specific help.
+      </li>
+    </ol>
+
+    <p>
+      For more information, visit
+      <a href="https://www.zelle.com/help-center"
+         target="_blank"
+         rel="noopener noreferrer">
+        Zelle's official Help Center.
+      </a>
+    </p>
+
+  </div>
+
+  <!-- COMMON QUESTIONS -->
+
+  <div class="steps">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>What if my Zelle payment is delayed?</h3>
+    <p>
+      Check the payment status through your bank's
+      official mobile app and contact your bank
+      if additional assistance is needed.
+    </p>
+
+    <h3>Where can I get enrollment assistance?</h3>
+    <p>
+      Your participating bank or credit union
+      can help with account enrollment questions.
+    </p>
+
+    <h3>How can I report a suspicious transaction?</h3>
+    <p>
+      Contact your bank immediately using the
+      official number on your debit card or bank website.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="contact-section" id="contact">
+
+  <h2>Contact Us</h2>
+
+  <p>
+    Have a question? Get in touch with us.
+  </p>
+
+  <div class="phone-box">
+
+    <p>Contact Us</p>
+
+    <a class="phone-number"
+       href="tel:+18139345813">
+       +1 813-934-5813
+    </a>
+
+    <p>
+      This is an independent contact number and
+      is not an official Zelle customer support number.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- NON AFFILIATION DISCLAIMER -->
+
+<section class="disclaimer">
+
+  <h3>Important Non-Affiliation Disclaimer</h3>
+
+  <p>
+    This website is independently operated and is not
+    affiliated with, endorsed by, sponsored by, or
+    officially connected to Zelle®, Early Warning
+    Services, LLC, or any participating financial institution.
+  </p>
+
+  <p>
+    Zelle® is a registered trademark of its respective owner.
+    This website does not provide official Zelle support,
+    access financial accounts, or process transactions.
+  </p>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <p>Independent Payment Information Guide</p>
+
+  <p>Not an official Zelle website.</p>
+
+  <p>© 2026 All Rights Reserved.</p>
+
+</footer>
+
+<!-- AUTOMATIC CONTACT POPUP -->
+
+<div class="popup-overlay"
+     id="contactPopup"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="popupTitle">
+
+  <div class="popup">
+
+    <button class="close"
+            id="closePopup"
+            aria-label="Close popup">
+      &times;
+    </button>
+
+    <div class="popup-icon">☎</div>
+
+    <h2 id="popupTitle">Contact Us</h2>
+
+    <p>
+      Have a question? Get in touch with us.
+    </p>
+
+    <a class="popup-number"
+       href="tel:+18139345813">
+       +1 813-934-5813
+    </a>
+
+    <p class="popup-note">
+      This is an independent contact number,
+      not an official Zelle support number.
+    </p>
+
+  </div>
+
+</div>
+
+<!-- POPUP JAVASCRIPT -->
+
+<script>
+
+const popup =
+  document.getElementById("contactPopup");
+
+const closeButton =
+  document.getElementById("closePopup");
+
+function closeContactPopup() {
+  popup.classList.remove("show");
+}
+
+closeButton.addEventListener(
+  "click",
+  closeContactPopup
+);
+
+popup.addEventListener("click", function(event) {
+  if (event.target === popup) {
+    closeContactPopup();
+  }
+});
+
+// Show popup after 3 seconds.
+
+window.addEventListener("load", function() {
+
+  setTimeout(function() {
+
+    popup.classList.add("show");
+
+  }, 3000);
+
+});
+
+// Close popup using Escape key.
+
+document.addEventListener("keydown", function(event) {
+
+  if (event.key === "Escape") {
+    closeContactPopup();
+  }
+
+});
+
+</script>
+
+</body>
+</html>
