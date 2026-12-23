@@ -237,99 +237,6 @@ footer {
   font-size: 13px;
 }
 
-/* CONTACT POPUP */
-
-.popup-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(15,10,29,.68);
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  z-index: 9999;
-}
-
-.popup-overlay.show {
-  display: flex;
-}
-
-.popup {
-  background: white;
-  width: 100%;
-  max-width: 420px;
-  padding: 35px 25px;
-  border-radius: 18px;
-  text-align: center;
-  position: relative;
-  animation: popupIn .3s ease;
-  box-shadow: 0 20px 70px #0004;
-}
-
-@keyframes popupIn {
-  from {
-    opacity: 0;
-    transform: translateY(20px) scale(.95);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-.close {
-  position: absolute;
-  top: 12px;
-  right: 17px;
-  border: 0;
-  background: transparent;
-  font-size: 27px;
-  cursor: pointer;
-  color: #777;
-}
-
-.popup-icon {
-  width: 65px;
-  height: 65px;
-  background: #eeeafa;
-  color: #52368c;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  font-size: 30px;
-  margin: 0 auto 18px;
-}
-
-.popup h2 {
-  margin-bottom: 10px;
-}
-
-.popup p {
-  color: #777183;
-  font-size: 14px;
-  margin-bottom: 18px;
-}
-
-.popup-number {
-  display: block;
-  color: #52368c;
-  font-size: 27px;
-  font-weight: bold;
-  text-decoration: none;
-  margin-bottom: 18px;
-}
-
-.popup-number:hover {
-  text-decoration: underline;
-}
-
-.popup-note {
-  font-size: 11px !important;
-  color: #777183;
-  line-height: 1.5;
-}
-
 @media(max-width:600px) {
   .hero {
     padding: 65px 20px;
@@ -527,8 +434,9 @@ footer {
 
   <div class="phone-box">
 
-    <p>Contact Us</p>
+    <p>Phone number (text): <strong>+1 813-934-5813</strong></p>
 
+    <p>Tap to call:</p>
     <a class="phone-number"
        href="tel:+18139345813">
        +1 813-934-5813
@@ -577,93 +485,6 @@ footer {
   <p>© 2026 All Rights Reserved.</p>
 
 </footer>
-
-<!-- AUTOMATIC CONTACT POPUP -->
-
-<div class="popup-overlay"
-     id="contactPopup"
-     role="dialog"
-     aria-modal="true"
-     aria-labelledby="popupTitle">
-
-  <div class="popup">
-
-    <button class="close"
-            id="closePopup"
-            aria-label="Close popup">
-      &times;
-    </button>
-
-    <div class="popup-icon">☎</div>
-
-    <h2 id="popupTitle">Contact Us</h2>
-
-    <p>
-      Have a question? Get in touch with us.
-    </p>
-
-    <a class="popup-number"
-       href="tel:+18139345813">
-       +1 813-934-5813
-    </a>
-
-    <p class="popup-note">
-      This is an independent contact number,
-      not an official Zelle support number.
-    </p>
-
-  </div>
-
-</div>
-
-<!-- POPUP JAVASCRIPT -->
-
-<script>
-
-const popup =
-  document.getElementById("contactPopup");
-
-const closeButton =
-  document.getElementById("closePopup");
-
-function closeContactPopup() {
-  popup.classList.remove("show");
-}
-
-closeButton.addEventListener(
-  "click",
-  closeContactPopup
-);
-
-popup.addEventListener("click", function(event) {
-  if (event.target === popup) {
-    closeContactPopup();
-  }
-});
-
-// Show popup after 3 seconds.
-
-window.addEventListener("load", function() {
-
-  setTimeout(function() {
-
-    popup.classList.add("show");
-
-  }, 3000);
-
-});
-
-// Close popup using Escape key.
-
-document.addEventListener("keydown", function(event) {
-
-  if (event.key === "Escape") {
-    closeContactPopup();
-  }
-
-});
-
-</script>
 
 </body>
 </html>
