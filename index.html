@@ -202,6 +202,10 @@ header {
   margin: 12px 0;
 }
 
+.steps p {
+  margin-top: 12px;
+}
+
 .contact-section {
   background: #eeeafa;
   padding: 60px 20px;
@@ -230,9 +234,22 @@ header {
   margin-bottom: 14px;
 }
 
+.phone-link {
+  display: inline-block;
+  color: #52368c;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 10px 0 14px;
+}
+
+.phone-link:hover {
+  text-decoration: underline;
+}
+
 .phone-paragraph {
   color: #27213b;
-  font-size: 16px;
+  font-size: 15px;
   line-height: 1.7;
 }
 
@@ -322,9 +339,11 @@ footer a:hover {
   <div class="hero-content">
     <span class="tag">Independent Information Resource</span>
     <h1>Peer-to-Peer Payment Information Guide</h1>
+    <!-- Plain text occurrence 1 -->
     <p>
       Read general educational guides about bank-to-bank payment networks, including Zelle®,
       enrollment basics, security awareness, and how to locate official support through your bank.
+      For questions about this independent website, our editorial line is +1 (813) 934-5813.
     </p>
     <a class="btn" href="#guides">Read Payment Guides</a>
   </div>
@@ -369,6 +388,10 @@ footer a:hover {
         <li>Select the built-in Help or Contact option provided by your financial institution.</li>
         <li>Reach out to your bank directly for any account-specific questions or transaction disputes.</li>
       </ol>
+      <!-- Plain text occurrence 2 -->
+      <p>
+        Need to reach the PaymentGuide website desk regarding the information in this guide? You can reach us at +1 (813) 934-5813 during regular business hours.
+      </p>
     </div>
 
     <div class="steps" id="faq">
@@ -389,6 +412,9 @@ footer a:hover {
     <p>Questions about the articles or information published on this independent website?</p>
     <div class="phone-box">
       <h3>PaymentGuide Phone Contact</h3>
+      <!-- Clickable link occurrence 1 -->
+      <a class="phone-link" href="tel:+18139345813">+1 (813) 934-5813</a>
+      <!-- Plain text occurrence 3 -->
       <p class="phone-paragraph">
         For general inquiries regarding the educational content on this independent website, you can reach us by phone at +1 (813) 934-5813 during regular business hours. This number belongs solely to PaymentGuide—we cannot access bank accounts, reverse payments, or provide official Zelle® customer support.
       </p>
@@ -411,6 +437,8 @@ footer a:hover {
 
 <footer>
   <p><strong>PaymentGuide</strong> — Independent Educational Resource</p>
+  <!-- Clickable link occurrence 2 -->
+  <p>Phone: <a href="tel:+18139345813">+1 (813) 934-5813</a></p>
   <div class="footer-links">
     <a href="#guides">Guides</a>
     <a href="#faq">FAQ</a>
